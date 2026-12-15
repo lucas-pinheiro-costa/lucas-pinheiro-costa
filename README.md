@@ -1,4 +1,4 @@
-<p align="center"><img width="80%" alt="Seja bem-vindo(a), pegue uma xícara de café e vamos conversar sobre software livre." src="./assets/gh-readme-header.png" /></a></p>
+<p align="center"><img width="50%" alt="Seja bem-vindo(a), pegue uma xícara de café e vamos conversar sobre software livre." src="./assets/gh-readme-header.png" /></a></p>
 
 <br />
 
@@ -8,7 +8,7 @@ Desenvolvedor em formação, curioso por metodologias ágeis, meticuloso e anal�
 
 - 🧑‍💻 Explorando o universo de Ciência de Dados e Cibersegurança
 
-- 🎯 Focado nos estudos para concursos públicos e na construção de novos hábitos
+- 🎯 Focado nos estudos e na construção de novos hábitos
 
 - ❤️ Entusiasta de linguagens fortemente tipadas
 
